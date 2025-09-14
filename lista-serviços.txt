@@ -1,0 +1,20 @@
+================================================================================
+
+hospedagem de site: permite que o seu site fique disponível na internet para qualquer pessoa acessar digitando o endereço (domínio).
+  - o site inclui arquivos, imagens, banco de dados.
+  - os arquivos ficam disponíveis 24h. pode haver algum SLA.
+  características
+    - o site pode estar armazenado em SSD (digamos 10GB, 20GB, etc).
+  serviços adicionais
+    segurança: SSL
+    backups do site: automatização
+    emails
+    suporte
+    migração
+hospedagem gerenciada: quando a Empresa hospeda o site e já configura a aplicação (wordpress, ecommerce).
+migração: você fornece os acessos do provedor antigo (FTP, cPanel, etc.) e a Empresa faz a cópia completa para que o site já funcione no novo ambiente, sem precisar refazer nada manualmente.
+  - em geral só serve para plataformas de código aberto.
+site: conjunto completo de páginas, arquivos e banco de dados que funcionam juntos sob um mesmo domínio ou subdomínio.
+  - cada site é representado por um domínio ou subdomínio.
+  Página: um único documento dentro de um site. é como uma folha dentro de um livro.
+  resumo: um projeto web completo vinculado a um domínio.
